@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 2,
+  "id": "docs-kanban",
+  "name": "文档看板",
+  "version": "0.1.0",
+  "description": "A sidebar panel built from Orca components.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "trusted-worker",
+  "main": "src/worker.ts",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [
+      {
+        "id": "docs-kanban",
+        "title": "文档看板",
+        "icon": "blocks",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  }
+}
